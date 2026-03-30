@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@+id/sort_option_1" android:title="Sort by Name / Date" app:showAsAction="never" />
+    <item android:id="@+id/sort_option_2" android:title="Sort by Country / Age / League" app:showAsAction="never" />
+    <item android:id="@+id/sort_option_3" android:title="Sort by Year / Number / Home Team" app:showAsAction="never" />
+</menu>
